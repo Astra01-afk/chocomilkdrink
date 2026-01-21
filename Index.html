@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Choco Milk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="logo.png" class="logo">
+        <h1>Selamat Datang di Choco Milk 🧋</h1>
+        <p>Minuman coklat favoritmu</p>
+    </header>
+
+    <!-- Poster -->
+    <section class="poster">
+        <img src="poster.jpg">
+    </section>
+
+    <!-- Menu -->
+    <section class="menu">
+        <h2>Menu</h2>
+
+        <div class="menu-card">
+            <h3>Choco Milk</h3>
+            <p>Minuman coklat susu segar</p>
+
+            <p class="price">Harga: Rp 7.000</p>
+
+            <label>Jumlah Pesanan:</label>
+            <input type="number" id="jumlah" value="1" min="1" oninput="hitungTotal()">
+
+            <p class="total">Total Bayar: <span id="total">Rp 7.000</span></p>
+
+            <button onclick="pesanWA()">Beli Sekarang</button>
+        </div>
+
+        <p class="thanks">Terima Kasih sudah memesan di Choco Milk 💖</p>
+    </section>
+
+    <!-- Tombol WA Mengambang -->
+    <a class="wa-float" href="https://wa.me/6283879043871" target="_blank">
+        💬
+    </a>
+
+    <script>
+        const harga = 7000;
+
+        function hitungTotal() {
+            let jumlah = document.getElementById("jumlah").value;
+            let total = harga * jumlah;
+            document.getElementById("total").innerText =
+                "Rp " + total.toLocaleString("id-ID");
+        }
+
+        function pesanWA() {
+            let jumlah = document.getElementById("jumlah").value;
+            let total = harga * jumlah;
+
+            let pesan =
+                "Pesanan : Choco Milk\n" +
+                "Jumlah : " + jumlah + "\n" +
+                "Total Bayar : Rp " + total.toLocaleString("id-ID");
+
+            let url = "https://wa.me/6283879043871?text=" + encodeURIComponent(pesan);
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+</html>
+

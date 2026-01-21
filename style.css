@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5e6d3;
+    color: #4b2e1f;
+}
+
+header {
+    background: #8b5a3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.poster {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.poster img {
+    max-width: 400px;
+    width: 90%;
+    border-radius: 12px;
+}
+
+.menu {
+    text-align: center;
+    padding: 20px;
+}
+
+.menu-card {
+    background: white;
+    max-width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.price {
+    font-weight: bold;
+}
+
+input {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+}
+
+button {
+    background: #6b3e26;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #4b2e1f;
+}
+
+.total {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.thanks {
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* WA Floating Button */
+.wa-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 26px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
